@@ -12,17 +12,8 @@
 
 ## 贡献者
 
-<div align="center">
-  <a href="https://github.com/2027lottery/lottery-docs/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=2027lottery/lottery-docs" />
-  </a>
-  <a href="https://github.com/2027lottery/wanxiang-2027-lottery-contracts/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=2027lottery/wanxiang-2027-lottery-contracts" />
-  </a>
-  <a href="https://github.com/2027lottery/wanxiang-2027-lottery-backend/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=2027lottery/wanxiang-2027-lottery-backend" />
-  </a>
-  <a href="https://github.com/2027lottery/.github/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=2027lottery/.github" />
-  </a>
-</div>
+感谢所有为这个项目做出贡献的人！
+
+<a href="https://github.com/orgs/2027lottery">
+  <img src="https://contribscope.relax3962.workers.dev/image?org=2027lottery&exclude_bots=true&shape=circle&columns=12&limit=48" alt="贡献者" />
+</a>
