@@ -1,6 +1,6 @@
-# Lottery 说明
+# Lottery 用于2027年会使用 说明
 
-如果你想看进度，可以看 [Project](https://github.com/orgs/2027lottery/projects/3)。
+如果你想看相关的开发等进度，可以看 [Project](https://github.com/orgs/2027lottery/projects/3)。
 
 当前展示：[决策：年会前是否提前开放技术文档](https://github.com/2027lottery/lottery-docs/issues/6)
 
