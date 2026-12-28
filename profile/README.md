@@ -1,4 +1,4 @@
-# Lottery 技术设计说明
+# Lottery 说明
 
 如果你想看进度，可以看 [Project](https://github.com/orgs/2027lottery/projects/3)。
 
